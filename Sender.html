@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Food Sender Form</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background: url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092') no-repeat center center/cover;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .form-container {
+      background: rgba(255, 255, 255, 0.15);
+      border-radius: 20px;
+      padding: 30px 40px;
+      box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      max-width: 500px;
+      width: 100%;
+      animation: fadeSlideIn 1s ease;
+      transition: all 0.3s ease;
+    }
+
+    .form-container:hover {
+      transform: scale(1.02);
+    }
+
+    .form-container h2 {
+      text-align: center;
+      color: white;
+      margin-bottom: 25px;
+      text-shadow: 1px 1px 3px black;
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    .form-group label {
+      display: block;
+      margin-bottom: 6px;
+      color: #fff;
+      font-weight: 600;
+    }
+
+    .form-group input,
+    .form-group textarea {
+      width: 100%;
+      padding: 10px;
+      border: none;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.9);
+      font-size: 16px;
+      transition: box-shadow 0.3s ease;
+    }
+
+    .form-group input:focus,
+    .form-group textarea:focus {
+      outline: none;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+
+    .btn-group {
+      display: flex;
+      gap: 10px;
+      justify-content: space-between;
+    }
+
+    .btn-group button {
+      flex: 1;
+      padding: 10px;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      color: #fff;
+      background: #ff6347;
+      transition: background 0.3s ease;
+    }
+
+    .btn-group button:hover {
+      background: #e5533d;
+    }
+
+    @keyframes fadeSlideIn {
+      0% {
+        opacity: 0;
+        transform: translateY(-40px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .form-container {
+        padding: 25px 20px;
+      }
+
+      .btn-group {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="form-container">
+    <h2>Send Your Food</h2>
+    <form action="Senderservlet" method="post">
+      <div class="form-group">
+        <label for="name">Your Name</label>
+        <input type="text" id="name" placeholder="Enter your name" name="username"required />
+      </div>
+
+      <div class="form-group">
+        <label for="foodname">Food Name</label>
+        <input type="text" id="foodname" placeholder="e.g. Veg Biryani, Sandwich" name="foodname" required />
+      </div>
+
+      <div class="form-group">
+        <label for="quantity">Food Quantity</label>
+        <input type="number" id="quantity" placeholder="e.g. 3 plates" name="foodquantity" required />
+      </div>
+
+      <div class="form-group">
+        <label for="location">Delivery Location</label>
+        <input type="text" id="location" placeholder="Enter address or area" name="userlocation" required />
+      </div>
+
+      <div class="form-group">
+        <label for="description">Description</label>
+        <textarea id="description" rows="3" placeholder="Additional info about the food (optional)" name="userdiscri"></textarea>
+      </div>
+
+      <div class="btn-group">
+        <button type="submit">Send</button>
+        <button type="reset">Cancel</button>
+      </div>
+    </form>
+  </div>
+</body>
+</html>

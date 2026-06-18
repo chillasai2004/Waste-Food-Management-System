@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Food Share Home</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      color: #fff;
+      background: url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=1400&q=80') no-repeat center center/cover;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      background: rgba(0, 0, 0, 0.6);
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    header h1 {
+      font-size: 1.8rem;
+      color: #ffe4b5;
+    }
+
+    nav a {
+      color: #f0e68c;
+      margin-left: 1.5rem;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffffff;
+    }
+
+    .main-content {
+      text-align: center;
+      padding: 3rem 1rem;
+      flex: 1;
+      backdrop-filter: blur(4px);
+      animation: fadeIn 1s ease-in;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .main-content h2 {
+      font-size: 2.5rem;
+      color: #fff8dc;
+      margin-bottom: 1rem;
+    }
+
+    .main-content p {
+      max-width: 700px;
+      margin: auto;
+      font-size: 1.1rem;
+      color: #fefefe;
+      margin-bottom: 2rem;
+    }
+
+    .button-group {
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    .button-group a {
+      background-color: #ffa500;
+      color: white;
+      padding: 0.8rem 1.8rem;
+      border-radius: 10px;
+      font-size: 1.1rem;
+      text-decoration: none;
+      transition: transform 0.3s ease, background-color 0.3s ease;
+    }
+
+    .button-group a.receiver {
+      background-color: #32cd32;
+    }
+
+    .button-group a:hover {
+      transform: scale(1.05);
+    }
+
+    .data-section {
+      margin-top: 4rem;
+      background: rgba(0, 0, 0, 0.6);
+      padding: 2rem;
+      border-radius: 12px;
+      max-width: 900px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .data-section h3 {
+      font-size: 1.8rem;
+      margin-bottom: 1rem;
+      color: #ffe4b5;
+    }
+
+    .data-section ul {
+      list-style: disc;
+      text-align: left;
+      max-width: 700px;
+      margin: 0 auto;
+      padding-left: 1.2rem;
+      font-size: 1rem;
+    }
+
+    .data-section ul li {
+      margin-bottom: 0.7rem;
+    }
+
+    footer {
+      background: rgba(0, 0, 0, 0.7);
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.95rem;
+      color: #ccc;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      nav {
+        margin-top: 0.5rem;
+      }
+
+      .main-content h2 {
+        font-size: 2rem;
+      }
+
+      .data-section ul {
+        font-size: 0.95rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header>
+    <h1>FoodShare</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#sender">Sender</a>
+      <a href="#receiver">Receiver</a>
+    </nav>
+  </header>
+
+  <!-- Main Section -->
+  <div class="main-content">
+    <h2>Welcome to FoodShare</h2>
+    <p>Bridge the gap between food surplus and hunger. Donate extra meals or request food with ease.</p>
+    <div class="button-group">
+      <a href="Sender.html" class="sender">Sender</a>
+      <a href="receiver.jsp" class="receiver">Receiver</a>
+    </div>
+
+    <!-- Food Waste Data -->
+    <section class="data-section">
+      <h3>Did You Know?</h3>
+      <ul>
+        <li>🍞 One-third of all food produced globally is wasted every year.</li>
+        <li>🌎 Food waste contributes to 8–10% of global greenhouse gas emissions.</li>
+        <li>🥗 In many cities, tons of perfectly edible food ends up in landfills daily.</li>
+        <li>💡 Sharing extra food can reduce hunger, save money, and protect the environment.</li>
+      </ul>
+    </section>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2025 FoodShare | Built with 💚 to fight food waste.
+  </footer>
+</body>
+</html>
